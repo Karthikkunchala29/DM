@@ -1,0 +1,8 @@
+numpy
+pandas
+tqdm
+orjson
+matplotlib
+fastapi
+uvicorn
+orjson
