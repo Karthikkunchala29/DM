@@ -1,22 +1,14 @@
-# python
 __pycache__/
 *.pyc
 .venv/
 .env
 .env.*
-
-# node / next
 appliances-ui/node_modules/
 appliances-ui/.next/
 appliances-ui/out/
-appliances-ui/npm-debug.log*
-appliances-ui/yarn-error.log*
-
-# data (do NOT commit dataset)
-data/
+[200~data/
 src/data/
 
-# misc
 .DS_Store
 *.swp
 *.swo
